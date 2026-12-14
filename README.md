@@ -30,22 +30,14 @@ HP Laser 102w 打印机在 Apple Silicon Mac 上的驱动安装与维护工具�
 
 ## 发布资产
 
-GitHub Release 应包含以下文件：
+GitHub Release 只上传以下 4 个文件：
 
 - `HP-Laser-102w-Driver-Manager-1.0.0-arm64.pkg`
 - `HP-Laser-102w-Driver-Manager-1.0.0-arm64.pkg.sha256`
 - `HP-Laser-102w-Driver-Manager-1.0.0-source.tar.gz`
 - `HP-Laser-102w-Driver-Manager-1.0.0-source.tar.gz.sha256`
-- `README.md`
-- `INSTALL.md`
-- `CONTRIBUTING.md`
-- `SECURITY.md`
-- `LICENSE`
-- `COPYRIGHT`
-- `NOTICE`
-- `ASSETS.txt`
 
-源码包包含本项目源码、SpliX 2.0.2 对应源码树、许可证和构建资料。发布时同步提供 `README.md`、`INSTALL.md`、`CONTRIBUTING.md`、`SECURITY.md`、`LICENSE`、`COPYRIGHT` 和 `NOTICE`，便于下载者核对安装、贡献与安全报告方式、版权和第三方来源。`ASSETS.txt` 记录版本号、PKG 和源码包的文件名及 SHA-256，可作为发布资产清单使用。
+`README.md` 全文作为 Release 正文，安装、修复和卸载步骤见仓库中的 `INSTALL.md`。`LICENSE`、`COPYRIGHT` 和 `NOTICE` 已随 PKG 安装到 `/Library/Printers/HP-Laser-102w/`，源码包内也包含完整许可证和 SpliX 2.0.2 上游 `COPYING`，因此不再作为单独附件重复上传。
 
 ## 下载与安装
 
@@ -186,13 +178,13 @@ build/GitHubRelease/VerifiedArtifacts/
 bash Scripts/prepare-release-assets.sh
 ```
 
-脚本会从已验收的 PKG 生成源码包、校验文件和 `ASSETS.txt`，并集中到：
+脚本会从已验收的 PKG 生成源码包和校验文件，并集中到：
 
 ```text
 build/GitHubRelease/DraftRelease/
 ```
 
-目录包含 PKG、PKG `.sha256`、源码包、源码包 `.sha256`、`README.md`、`INSTALL.md`、`CONTRIBUTING.md`、`SECURITY.md`、`LICENSE`、`COPYRIGHT`、`NOTICE` 和 `ASSETS.txt`。`README.md` 同时作为 GitHub Draft Release 正文。上传前应确认源码包不包含本机签名配置、内部 `Docs/`、构建目录或个人路径。
+目录只包含 4 个发布附件：PKG、PKG `.sha256`、源码包和源码包 `.sha256`。仓库根目录的 `README.md` 同时作为 GitHub Draft Release 正文。上传前应确认源码包不包含本机签名配置、内部 `Docs/`、构建目录或个人路径。
 
 ### 6. 发布前复核
 

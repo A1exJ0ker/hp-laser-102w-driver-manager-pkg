@@ -144,24 +144,20 @@ fi
 
 /bin/cp "$pkg_path" "$output_dir/$pkg_name"
 /bin/cp "$pkg_path.sha256" "$output_dir/$pkg_name.sha256"
-/bin/cp INSTALL.md "$output_dir/INSTALL.md"
-/bin/cp CONTRIBUTING.md "$output_dir/CONTRIBUTING.md"
-/bin/cp SECURITY.md "$output_dir/SECURITY.md"
-/bin/cp README.md "$output_dir/README.md"
-/bin/cp LICENSE "$output_dir/LICENSE"
-/bin/cp COPYRIGHT "$output_dir/COPYRIGHT"
-/bin/cp NOTICE "$output_dir/NOTICE"
 
 (cd "$output_dir" && /usr/bin/shasum -a 256 "$source_name" > "$source_name.sha256")
 
-cat > "$output_dir/ASSETS.txt" <<EOF
-version=$version
-pkg=$pkg_name
-pkg_sha256=$(/usr/bin/shasum -a 256 "$pkg_path" | /usr/bin/awk '{print $1}')
-source=$source_name
-source_sha256=$(/usr/bin/shasum -a 256 "$source_path" | /usr/bin/awk '{print $1}')
-generated_at=$(/bin/date -u '+%Y-%m-%dT%H:%M:%SZ')
-EOF
+# The draft release carries only the four files a downloader needs. License and
+# notice files ship inside the PKG payload and inside the source archive.
+/bin/rm -f \
+    "$output_dir/INSTALL.md" \
+    "$output_dir/CONTRIBUTING.md" \
+    "$output_dir/SECURITY.md" \
+    "$output_dir/README.md" \
+    "$output_dir/LICENSE" \
+    "$output_dir/COPYRIGHT" \
+    "$output_dir/NOTICE" \
+    "$output_dir/ASSETS.txt"
 
 printf 'Draft release assets ready: %s\n' "$output_dir"
 /bin/ls -lh "$output_dir"
