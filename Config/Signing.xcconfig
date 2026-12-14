@@ -1,0 +1,14 @@
+// Development builds may use a local Apple Development identity. Release
+// builds and the PKG release script always disable identity-based signing.
+// Keep the real team identifier only in the ignored Signing.local.xcconfig.
+#include? "Signing.local.xcconfig"
+
+// Release artifacts must not inherit the developer identity from a local
+// configuration. Keep these overrides after the optional include.
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = Apple Development
+
+CODE_SIGNING_ALLOWED[config=Release] = NO
+CODE_SIGNING_REQUIRED[config=Release] = NO
+CODE_SIGN_IDENTITY[config=Release] =
+DEVELOPMENT_TEAM[config=Release] =

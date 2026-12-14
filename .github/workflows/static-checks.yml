@@ -1,0 +1,72 @@
+name: Static checks
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  repository-hygiene:
+    runs-on: macos-26
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check shell syntax
+        run: |
+          bash -n Scripts/build-release-pkg.sh
+          bash -n Scripts/check-public-tree.sh
+          bash -n Scripts/prepare-release-assets.sh
+          bash -n Scripts/check-signing.sh
+          bash -n Scripts/rebuild-ppd.sh
+          bash -n Scripts/pkg-scripts/postinstall
+          bash -n Scripts/pkg-scripts/uninstall.sh
+
+      - name: Reject local secrets and paths
+        run: |
+          set -euo pipefail
+          if git grep -n -I -E 'BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY|/Users/[A-Za-z0-9._-]+'; then
+            echo "A private key or absolute user path was found."
+            exit 1
+          fi
+          bash Scripts/check-public-tree.sh
+          if git ls-files --error-unmatch Config/Signing.local.xcconfig >/dev/null 2>&1; then
+            echo "Local signing configuration must not be tracked."
+            exit 1
+          fi
+          if git ls-files | grep -E '^Docs/' ; then
+            echo "Internal Docs/ entries must not be tracked."
+            exit 1
+          fi
+
+      - name: Validate project parameters
+        run: |
+          set -euo pipefail
+          if grep -nE '^[[:space:]]*DEVELOPMENT_TEAM[[:space:]]*=[[:space:]]*[^[:space:]]+' \
+            HPLaser102wDriverManager.xcodeproj/project.pbxproj; then
+            echo "Generated project must not contain a literal Team ID."
+            exit 1
+          fi
+          grep -Fq 'Signing.local.xcconfig' Config/Signing.xcconfig
+          grep -Fq 'YOUR_TEAM_ID' Config/Signing.local.xcconfig.example
+
+      - name: Validate license and notice
+        run: |
+          grep -Fq 'GPL-2.0-only' COPYRIGHT
+          cmp LICENSE ThirdParty/SpliX-2.0.2/COPYING
+          grep -Fq 'SpliX 2.0.2' NOTICE
+          grep -Fq 'affiliated with' NOTICE
+          test -f ThirdParty/SpliX-2.0.2/COPYING
+          test -f ThirdParty/SpliX-2.0.2/source/src/rastertoqpdl.cpp
+
+      - name: Verify tracked file checksums
+        run: |
+          set -euo pipefail
+          shasum -a 256 -c --status checksums.sha256
+          echo "checksums.sha256 verified."
+
+      - name: Rebuild and verify shipped PPD
+        run: bash Scripts/rebuild-ppd.sh

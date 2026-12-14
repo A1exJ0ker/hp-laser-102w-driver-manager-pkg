@@ -1,0 +1,159 @@
+name: HPLaser102wDriverManager
+
+options:
+  bundleIdPrefix: com.Manager
+  createIntermediateGroups: true
+  deploymentTarget:
+    macOS: "26.0"
+
+settings:
+  base:
+    ARCHS: arm64
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    SWIFT_VERSION: "6.0"
+
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+
+targets:
+  App:
+    type: application
+    platform: macOS
+    sources:
+      - path: App/Sources
+        excludes:
+          - '*.backup-*'
+      - path: Shared/Sources
+      - path: Drivers
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.Manager.HPLaser102wDriver
+        PRODUCT_NAME: "HP Laser 102w Driver Manager"
+        GENERATE_INFOPLIST_FILE: YES
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_KEY_CFBundleDisplayName: "HP Laser 102w Driver Manager"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  hp102wctl:
+    type: tool
+    platform: macOS
+    sources:
+      - path: CLI/hp102wctl/Sources
+      - path: Shared/Sources/DetectionSnapshot.swift
+      - path: Shared/Sources/DetectionSnapshotPresentation.swift
+      - path: Shared/Sources/AppResourceLocator.swift
+      - path: Shared/Sources/DiagnosticModels.swift
+      - path: Shared/Sources/DriverManifest.swift
+      - path: Shared/Sources/DriverResourceIntegrity.swift
+      - path: Shared/Sources/InstallModels.swift
+      - path: Shared/Sources/PrinterConfiguration.swift
+      - path: Shared/Sources/ProductIdentity.swift
+      - path: Shared/Sources/CUPSQueueModels.swift
+      - path: Shared/Sources/IPPProtocolCodec.swift
+      - path: Shared/Sources/DetectionCommandPolicy.swift
+      - path: Helper/Sources/CUPSQueueConfigurator.swift
+      - path: Helper/Sources/DetectionSnapshotService.swift
+      - path: Helper/Sources/DriverDiagnostics.swift
+      - path: Helper/Sources/DriverInstallFileSystem.swift
+      - path: Helper/Sources/DriverInstallAtomicInstaller.swift
+      - path: Helper/Sources/DriverInstallPreflight.swift
+      - path: Helper/Sources/DriverInstallAtomicRollback.swift
+      - path: Helper/Sources/DriverInstallRecoveryAuditor.swift
+      - path: Helper/Sources/DriverInstallTransactionJournal.swift
+      - path: Helper/Sources/DriverInstallExecutor.swift
+      - path: Helper/Sources/DriverInstallBackup.swift
+      - path: Helper/Sources/DriverInstallTransactionCoordinator.swift
+      - path: Helper/Sources/PostInstallVerifier.swift
+      - path: Helper/Sources/InstallPlanRegistry.swift
+      - path: Helper/Sources/CLIUninstallFinalizer.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.Manager.HPLaser102wDriver.hp102wctl
+        PRODUCT_NAME: hp102wctl
+        CODE_SIGNING_ALLOWED: NO
+        SKIP_INSTALL: YES
+
+  CoreTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Shared/Sources
+      - path: Helper/Sources
+      - path: Tests/CoreTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.Manager.HPLaser102wDriver.CoreTests
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
+        SKIP_INSTALL: YES
+
+  AppCLITests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: App/Sources/CLIExecution
+      - path: App/Sources/CUPSQueueDiscoveryManager.swift
+      - path: App/Sources/PrinterConfigurationStore.swift
+      - path: Shared/Sources
+      - path: Tests/AppCLITests
+    dependencies:
+      - target: hp102wctl
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.Manager.HPLaser102wDriver.AppCLITests
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_HP102WCTLExecutablePath: "$(BUILT_PRODUCTS_DIR)/hp102wctl"
+        CODE_SIGNING_ALLOWED: NO
+        SKIP_INSTALL: YES
+
+schemes:
+  App:
+    build:
+      targets:
+        App: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+
+  hp102wctl:
+    build:
+      targets:
+        hp102wctl: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+
+  CoreTests:
+    build:
+      targets:
+        CoreTests: all
+    test:
+      config: Debug
+      targets:
+        - CoreTests
+
+  AppCLITests:
+    build:
+      targets:
+        AppCLITests: all
+    test:
+      config: Debug
+      targets:
+        - AppCLITests
+
+  AllTests:
+    build:
+      targets:
+        CoreTests: all
+        AppCLITests: all
+    test:
+      config: Debug
+      targets:
+        - CoreTests
+        - AppCLITests

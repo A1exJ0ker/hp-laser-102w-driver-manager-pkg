@@ -1,0 +1,76 @@
+# Build products and generated test results
+/build/
+DerivedData/
+.build/
+*.app/
+*.framework/
+*.xctest/
+*.xcarchive/
+*.xcresult/
+*.dSYM/
+*.dmg
+*.pkg
+*.ipa
+*.o
+*.hmap
+*.xcent
+*.xcent.der
+
+# Xcode and editor user data
+**/xcuserdata/
+**/xcshareddata/swiftpm/
+*.xcuserstate
+*.xcscmblueprint
+.vscode/
+.idea/
+.swiftpm/
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+._*
+
+# Internal engineering records and local documents
+# All Docs/ entries stay local, including the development signing guide.
+/Docs/
+AGENTS.md
+PROJECT_HANDOFF.md
+产品开发流程与模块实施规范.md
+ENGINEERING-REVIEW-*.md
+
+# Local collaboration, validation and diagnostics
+/.workbuddy/
+/LocalDiagnostics/
+/LocalRelease/
+Logs/
+*.log
+*.ips
+*.crash
+
+# Local backups and temporary files
+*.before-*
+*.backup-*
+*.bak
+*.bak-*
+*.orig
+*.swp
+*.tmp
+*~
+
+# Local credentials and signing material
+.env
+.env.*
+*.secrets
+*.local.*
+!Config/Signing.local.xcconfig.example
+*.p12
+*.pfx
+*.pem
+*.key
+*.p8
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# Embedded upstream Git metadata
+/ThirdParty/SpliX-2.0.2/source/.git/

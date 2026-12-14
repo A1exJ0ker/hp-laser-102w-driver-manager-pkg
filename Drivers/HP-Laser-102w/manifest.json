@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "driver": {
+    "id": "hp-laser-102w",
+    "name": "HP Laser 102w macOS Driver",
+    "supported_models": [
+      "HP Laser 102w"
+    ],
+    "architecture": [
+      "arm64"
+    ],
+    "minimum_macos": "26.0"
+  },
+  "filter": {
+    "filename": "rastertoqpdl",
+    "path": "arm64/rastertoqpdl",
+    "format": "Mach-O",
+    "architecture": "arm64",
+    "sha256": "ed253f2635016ac09815506d83cfd15a7d4f9db2318f65032e667b1604dfb4b0",
+    "install_path": "/usr/local/libexec/cups/filter/rastertoqpdl"
+  },
+  "ppd": {
+    "filename": "HP-Laser-102w.ppd",
+    "path": "PPD/HP-Laser-102w.ppd",
+    "sha256": "181eec621b0ec3cfbd4a503e08f17755fac69fb28c2cda2e312ad1c502671475",
+    "cups_filter_path": "/usr/local/libexec/cups/filter/rastertoqpdl",
+    "upstream_filename": "ppd/hp.drv.in"
+  },
+  "third_party": {
+    "name": "SpliX",
+    "version": "2.0.2",
+    "repository": "https://github.com/OpenPrinting/splix",
+    "commit": "9bde257882a1ebcf15a97ff4685d34053383e3f8",
+    "license": "GPL-2.0",
+    "source_path": "ThirdParty/SpliX-2.0.2/source"
+  }
+}

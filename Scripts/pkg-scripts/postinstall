@@ -1,0 +1,100 @@
+#!/bin/bash
+# Package postinstall script. Runs as root from the unsigned installer package.
+# Installs no print queue: queue names and device URIs are runtime user input.
+set -euo pipefail
+
+if [[ "$EUID" -ne 0 ]]; then
+    printf 'postinstall must run as root.\n' >&2
+    exit 1
+fi
+
+filter_path='/usr/local/libexec/cups/filter/rastertoqpdl'
+filter_dir='/usr/local/libexec/cups/filter'
+install_dir='/Library/Printers/HP-Laser-102w'
+driver_root="$install_dir/Drivers/HP-Laser-102w"
+ppd_path="$driver_root/PPD/HP-Laser-102w.ppd"
+manifest_path="$driver_root/manifest.json"
+license_path="$driver_root/LICENSES/GPL-2.0.txt"
+cli_path="$install_dir/bin/hp102wctl"
+receipt_path="$install_dir/receipt.json"
+app_bundle='/Applications/HP Laser 102w Driver Manager.app'
+app_info_plist="$app_bundle/Contents/Info.plist"
+script_dir="$(cd "$(dirname "$0")" && pwd)"
+pkg_version_file="$script_dir/pkg-version.txt"
+payload_id='com.Manager.HPLaser102wDriver.pkg'
+filter_expected_sha='ed253f2635016ac09815506d83cfd15a7d4f9db2318f65032e667b1604dfb4b0'
+ppd_expected_sha='181eec621b0ec3cfbd4a503e08f17755fac69fb28c2cda2e312ad1c502671475'
+
+sha256_of() {
+    /usr/bin/shasum -a 256 "$1" | /usr/bin/awk '{print $1}'
+}
+
+assert_expected_file() {
+    local path="$1" expected="$2" actual
+    if [[ ! -f "$path" ]]; then
+        printf 'Expected file is missing: %s\n' "$path" >&2
+        exit 1
+    fi
+    actual="$(sha256_of "$path")"
+    if [[ "$actual" != "$expected" ]]; then
+        printf 'SHA-256 mismatch for %s: expected %s, got %s\n' "$path" "$expected" "$actual" >&2
+        exit 1
+    fi
+    printf '%s' "$actual"
+}
+
+# CUPS refuses to execute a filter that is not owned by root.
+if [[ ! -d "$filter_dir" ]]; then
+    /bin/mkdir -p "$filter_dir"
+fi
+/bin/chmod 755 "$filter_dir"
+/usr/sbin/chown root:wheel "$filter_dir"
+
+/bin/chmod 755 "$filter_path"
+/usr/sbin/chown root:wheel "$filter_path"
+/bin/chmod 755 "$install_dir" "$install_dir/bin" "$driver_root" \
+    "$driver_root/arm64" "$driver_root/PPD" "$driver_root/LICENSES"
+/usr/sbin/chown -R root:wheel "$install_dir"
+/bin/chmod 755 "$cli_path" "$install_dir/uninstall.sh"
+/bin/chmod 644 "$ppd_path" "$manifest_path" "$license_path" \
+    "$install_dir/INSTALL.txt" "$install_dir/LICENSE.txt" \
+    "$install_dir/COPYRIGHT.txt" "$install_dir/NOTICE.txt"
+
+filter_sha="$(assert_expected_file "$filter_path" "$filter_expected_sha")"
+ppd_sha="$(assert_expected_file "$ppd_path" "$ppd_expected_sha")"
+manifest_sha="$(sha256_of "$manifest_path")"
+license_sha="$(sha256_of "$license_path")"
+cli_sha="$(sha256_of "$cli_path")"
+
+if [[ ! -f "$pkg_version_file" ]]; then
+    printf 'Package version file is missing: %s\n' "$pkg_version_file" >&2
+    exit 1
+fi
+version="$(/bin/cat "$pkg_version_file")"
+if [[ -z "$version" || "$version" == *$'\n'* ]]; then
+    printf 'Package version file is invalid: %s\n' "$pkg_version_file" >&2
+    exit 1
+fi
+if [[ ! -f "$app_info_plist" ]]; then
+    printf 'App bundle was not installed at the fixed path: %s\n' "$app_bundle" >&2
+    exit 1
+fi
+installed_version="$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$app_info_plist" 2>/dev/null || true)"
+if [[ "$installed_version" != "$version" ]]; then
+    printf 'Installed App version mismatch: expected %s, got %s\n' "$version" "$installed_version" >&2
+    exit 1
+fi
+installed_at="$(/bin/date -u '+%Y-%m-%dT%H:%M:%SZ')"
+
+# Receipt is informational; ownership records for queues stay in
+# /private/var/db/com.Manager.HPLaser102wDriver.queues/ and are created at runtime.
+/usr/bin/printf '{\n  "payload_id": "%s",\n  "version": "%s",\n  "installed_at": "%s",\n  "filter": {\n    "path": "%s",\n    "sha256": "%s"\n  },\n  "ppd": {\n    "path": "%s",\n    "sha256": "%s"\n  },\n  "cli": {\n    "path": "%s",\n    "sha256": "%s"\n  },\n  "manifest": {\n    "path": "%s",\n    "sha256": "%s"\n  },\n  "license": {\n    "path": "%s",\n    "sha256": "%s"\n  }\n}\n' \
+    "$payload_id" "$version" "$installed_at" \
+    "$filter_path" "$filter_sha" "$ppd_path" "$ppd_sha" \
+    "$cli_path" "$cli_sha" "$manifest_path" "$manifest_sha" \
+    "$license_path" "$license_sha" > "$receipt_path"
+/bin/chmod 644 "$receipt_path"
+/usr/sbin/chown root:wheel "$receipt_path"
+
+printf 'Installed App, CLI, CUPS filter and driver resources. No print queue was created; add the printer in System Settings.\n'
+exit 0

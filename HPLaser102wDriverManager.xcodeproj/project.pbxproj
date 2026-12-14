@@ -1,0 +1,1028 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00D90EB97E7A22A79862BAE0 /* DriverInstallTransactionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70DA52A18E98A4AE49E36FC5 /* DriverInstallTransactionCoordinator.swift */; };
+		019858B0FE15BDB82015B47F /* CUPSQueueDiscoveryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11A7C60BDCBD1D10CEC8DE0A /* CUPSQueueDiscoveryManager.swift */; };
+		075D0579598214296B6CF7F0 /* DriverManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EA7227C8777DF86CCEAC62E /* DriverManifest.swift */; };
+		07E14AB60D89548B404D01D4 /* InstallModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F442E4DC484D4A14664CFC /* InstallModels.swift */; };
+		0809C160F945F021E348C9C7 /* HP102WCTLClientService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6D93D95870E18A5825C1B02 /* HP102WCTLClientService.swift */; };
+		09C8C236DFAF43D515E853CA /* HP102WCTLClientService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6D93D95870E18A5825C1B02 /* HP102WCTLClientService.swift */; };
+		0B7C8B3FEEBBA683221F6E65 /* DriverInstallAtomicRestorerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C888A642A4208EE710FE9F5E /* DriverInstallAtomicRestorerTests.swift */; };
+		0BA20DAF1AF1FA7B1409BE94 /* PrinterConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35A7C9E1DEB69961283F94E /* PrinterConfiguration.swift */; };
+		0D3BC1F28ABB8A78786088D5 /* DiagnosticModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5389978740B1FE8E622B1FC2 /* DiagnosticModels.swift */; };
+		0D6C5807423F4D1E684194AA /* HP102WCTLExecutionPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77A08DEEE98C71630A81B83D /* HP102WCTLExecutionPolicy.swift */; };
+		0E0F160189F55CEF55D05918 /* DriverInstallFileSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3866D04DC4EE684799A4CED /* DriverInstallFileSystem.swift */; };
+		152D184D71CB2016E5E9C97F /* DriverManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EA7227C8777DF86CCEAC62E /* DriverManifest.swift */; };
+		16CD2463C910083639C5DADC /* HP102WCTLExecutionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A2FAD73D2F77054BC092FC3 /* HP102WCTLExecutionTests.swift */; };
+		16DC434420DD558539623A78 /* HP102WCTLCLIReadinessManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3098396E74832B385C22B3F /* HP102WCTLCLIReadinessManager.swift */; };
+		18D780C09E14CE82FB92158E /* DetectionSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D210E9E287FDB8FCF2FB291 /* DetectionSnapshot.swift */; };
+		191F1BC9D71EAA860FF5EEE3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D5E9032F3A2B094FCFE21DC /* ContentView.swift */; };
+		198FF693934A5AE84FA8D71C /* InstallModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F442E4DC484D4A14664CFC /* InstallModels.swift */; };
+		1D7E95F59DFDD36B503B88C8 /* HP102WCTLExecutionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C43A91D9FA028F1AB7F4183 /* HP102WCTLExecutionModels.swift */; };
+		1E46B19E31AF2A7167B9DD89 /* DriverInstallBackupTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 623C5DA342E70C1844B380A5 /* DriverInstallBackupTests.swift */; };
+		236435528A9748728A306A16 /* ProductIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CE947C31BCB51BB0C06E7B6 /* ProductIdentity.swift */; };
+		250CAFB8D460DBE130B0B69C /* InstallPlanRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1E2B1AE6EC1A8006688FD15 /* InstallPlanRegistry.swift */; };
+		2794C6A4062F36F16B7B8828 /* CUPSQueueDiscoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2270F60ACB35C34B3414687 /* CUPSQueueDiscoveryTests.swift */; };
+		27AB834BC0987B075847317A /* DetectionSnapshotPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AA1332FA523C68C85D4C06A /* DetectionSnapshotPresentation.swift */; };
+		283B172BE1E81D7F14825E8C /* HP102WCTLCommandBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADBE9158E08C39FAB37D7B83 /* HP102WCTLCommandBuilder.swift */; };
+		2949B78F1399D1182A2070AF /* DriverResourceIntegrity.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAC612F9429010B9DCFE48A9 /* DriverResourceIntegrity.swift */; };
+		298C0FC4F32F58016DABBC95 /* Drivers in Resources */ = {isa = PBXBuildFile; fileRef = 0FEA6210E14ABE899E66CA49 /* Drivers */; };
+		2AE4E099F224EE35A4ADC9D5 /* HP102WCTLPrivilegedRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C1007BCB900C4D2663EEBE /* HP102WCTLPrivilegedRunner.swift */; };
+		2AEBBD1E13B0B208712B78A7 /* DetectionSnapshotService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2029653A3565340EE6A88A /* DetectionSnapshotService.swift */; };
+		2C6A278D2D3CB22FEBF5595D /* DriverInstallTransactionCoordinatorGateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28687F00E212BB75440320C /* DriverInstallTransactionCoordinatorGateTests.swift */; };
+		2F0C15C3D6F169CEF917EE02 /* HP102WCTLPrivilegedRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C1007BCB900C4D2663EEBE /* HP102WCTLPrivilegedRunner.swift */; };
+		2F4021B6C66F1E53E89B36F4 /* InstallModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F442E4DC484D4A14664CFC /* InstallModels.swift */; };
+		3873C853F4ED7EBDEE067E0C /* DiagnosticModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5389978740B1FE8E622B1FC2 /* DiagnosticModels.swift */; };
+		389F443800928673F3CF35CB /* InstallPlanRegistryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 276BC5FF36C8EC5C5B5C3C78 /* InstallPlanRegistryTests.swift */; };
+		3BC5386A50A1D70481CBE691 /* PrinterConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35A7C9E1DEB69961283F94E /* PrinterConfiguration.swift */; };
+		3F64CB1F2350DF597AB4C9E3 /* DriverInstallBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C094A06B248E213B4DEC494 /* DriverInstallBackup.swift */; };
+		4949B2E7AEAE0011FD39D9E4 /* CLIUninstallFinalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C6199BB8E6BDA7297D8F7A6 /* CLIUninstallFinalizer.swift */; };
+		4B1D3BB630E7B2106F015449 /* AppResourceLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76FE220B1BBB20953E15B728 /* AppResourceLocator.swift */; };
+		4C1BA9C0CDFA7D1C3EE8A718 /* AppResourceLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76FE220B1BBB20953E15B728 /* AppResourceLocator.swift */; };
+		4C80D18B60A8F09484502C5E /* PrinterConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35A7C9E1DEB69961283F94E /* PrinterConfiguration.swift */; };
+		555F62D2CC5E24BB8EA7D8AC /* DriverInstallFileSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3866D04DC4EE684799A4CED /* DriverInstallFileSystem.swift */; };
+		56E13045B79E58DD03E923B3 /* DriverManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EA7227C8777DF86CCEAC62E /* DriverManifest.swift */; };
+		572615E74564175FE7572FFC /* DriverInstallRecoveryAuditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E57E9BE51D4755D6C4F736B /* DriverInstallRecoveryAuditor.swift */; };
+		58D452B07003347E56A8ABA8 /* CUPSQueueModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CD9FA788CF13CA76EEC589 /* CUPSQueueModels.swift */; };
+		5CD766C5C1C88AC55BAFAE51 /* DriverInstallRecoveryAuditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E57E9BE51D4755D6C4F736B /* DriverInstallRecoveryAuditor.swift */; };
+		5F049FC7FCD01558FC572316 /* CUPSQueueDiscoveryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11A7C60BDCBD1D10CEC8DE0A /* CUPSQueueDiscoveryManager.swift */; };
+		60DF113DC7BBC635CF5FC6FF /* IPPProtocolCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4734B441C2C01FF5EB4280D6 /* IPPProtocolCodec.swift */; };
+		618125183FAF81A63EA3E0E8 /* DriverInstallTransactionJournal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B457C1C818AAC9FAD907486 /* DriverInstallTransactionJournal.swift */; };
+		622A93F10DF8B502F512F599 /* DetectionSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D210E9E287FDB8FCF2FB291 /* DetectionSnapshot.swift */; };
+		62651163753DD3B37C757591 /* DetectionCommandPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BAB54ABD9C65E2FEE91CC96 /* DetectionCommandPolicy.swift */; };
+		65023255EED66C39E73DAC56 /* DriverDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40EC2F53D36A5F916EFB7C40 /* DriverDiagnostics.swift */; };
+		652ACCFE7B8B4BAF3B8003E5 /* InstallExecutionChainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C180F8AB9DC4C13BA0CFD9B /* InstallExecutionChainTests.swift */; };
+		6568AE48192B2DD892A69D6A /* PostInstallVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C11F28E55D41AFCAFD10EA /* PostInstallVerifier.swift */; };
+		65EC5283989013D226DC2836 /* CUPSQueueModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CD9FA788CF13CA76EEC589 /* CUPSQueueModels.swift */; };
+		66D048ABDFF7FE9577793A35 /* DriverInstallExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 330766E89AE36BD196590976 /* DriverInstallExecutor.swift */; };
+		68FCDCA8A6EC5C4AD3687622 /* HP102WCTLCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBE0F7FFF4C8E3BCC93CE99 /* HP102WCTLCommand.swift */; };
+		6A63A00C6D4BC145B1DB1BD8 /* HP102WCTLLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D4009346BF0E64B6266F55F /* HP102WCTLLocator.swift */; };
+		6DEB5D2CB6E9FD113B536515 /* AppResourceLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76FE220B1BBB20953E15B728 /* AppResourceLocator.swift */; };
+		6EEC23FB512257B5729BFA34 /* DriverInstallPreflightTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0609C841243CE0FB8121BD7 /* DriverInstallPreflightTests.swift */; };
+		6F3A4C16573AC587C5763F18 /* DetectionSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D210E9E287FDB8FCF2FB291 /* DetectionSnapshot.swift */; };
+		6FBF99F57E2A3BD3302946CE /* DriverInstallRecoveryAuditorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 388F01E1930B643DF79F6AD7 /* DriverInstallRecoveryAuditorTests.swift */; };
+		72B8258E4EEBC709763F0188 /* DetectionSnapshotPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AA1332FA523C68C85D4C06A /* DetectionSnapshotPresentation.swift */; };
+		773C4D3078A8908769D467A7 /* DetectionSnapshotService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2029653A3565340EE6A88A /* DetectionSnapshotService.swift */; };
+		775608405B4B9D092C60522D /* DetectionSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D210E9E287FDB8FCF2FB291 /* DetectionSnapshot.swift */; };
+		7AC7E9CAFA447CA3C2EC0358 /* InstallModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F442E4DC484D4A14664CFC /* InstallModels.swift */; };
+		7E94D829D3948A2694F8384C /* InstallExecutionSnapshotGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EE22E14268A3A8CE502E923 /* InstallExecutionSnapshotGuard.swift */; };
+		7EEE963D5F62139434F6821B /* HP102WCTLLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D4009346BF0E64B6266F55F /* HP102WCTLLocator.swift */; };
+		7F0311FD54821AE4DF338EA5 /* InstallPlanRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1E2B1AE6EC1A8006688FD15 /* InstallPlanRegistry.swift */; };
+		806EDFF98544B793C4212FC0 /* DetectionCommandPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BAB54ABD9C65E2FEE91CC96 /* DetectionCommandPolicy.swift */; };
+		8215CAA6DBFD2314F8030DE7 /* CLIUninstallFinalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C6199BB8E6BDA7297D8F7A6 /* CLIUninstallFinalizer.swift */; };
+		850C63E7C7DDE9A44B35DA4D /* HP102WCTLExecutionPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77A08DEEE98C71630A81B83D /* HP102WCTLExecutionPolicy.swift */; };
+		878330CE80851ECD4FFCB9E0 /* PostInstallVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5C11F28E55D41AFCAFD10EA /* PostInstallVerifier.swift */; };
+		899E14AC73C25222755777E6 /* DriverInstallAtomicInstaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CF0DD3C4F16EA59ED64A157 /* DriverInstallAtomicInstaller.swift */; };
+		8A77453AFE435B7D73A28FCE /* PostInstallVerifierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F9FCF1FC5C753134F24EDC4 /* PostInstallVerifierTests.swift */; };
+		8BD90999BD92D5A1B0F8FCE5 /* HP102WCTLCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBE0F7FFF4C8E3BCC93CE99 /* HP102WCTLCommand.swift */; };
+		91EFBE88E89C190A3F377C4E /* DriverInstallExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 330766E89AE36BD196590976 /* DriverInstallExecutor.swift */; };
+		943881F17505C52AF37970BD /* PrinterConfigurationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95D363EC2996DA9BF7C7E8B8 /* PrinterConfigurationTests.swift */; };
+		955A9069723C6EAA58B855DC /* DriverInstallAtomicRollback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16EE9A7D28543A7749D2078E /* DriverInstallAtomicRollback.swift */; };
+		962F84DDCEF34D3FA385A325 /* InstallExecutionSnapshotGuardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8F3A5C63D814D67FD2A282 /* InstallExecutionSnapshotGuardTests.swift */; };
+		99033F8E91E7AD7967E7D860 /* DriverInstallPreflight.swift in Sources */ = {isa = PBXBuildFile; fileRef = B88B8F31F59F70BC999D7F15 /* DriverInstallPreflight.swift */; };
+		9A7C8E016D35E342F4391A97 /* DetectionSnapshotPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AA1332FA523C68C85D4C06A /* DetectionSnapshotPresentation.swift */; };
+		9C2EACD33DDD118EF53B279E /* DetectionCommandPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BAB54ABD9C65E2FEE91CC96 /* DetectionCommandPolicy.swift */; };
+		A0B34D71CC7E77DB4EBCFCC7 /* ProductIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CE947C31BCB51BB0C06E7B6 /* ProductIdentity.swift */; };
+		A1BE26331C5660489D9A6C08 /* CUPSQueueConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3FBEB89A43EFD43E7D83973 /* CUPSQueueConfigurator.swift */; };
+		A55D27CD4FFFCCE44942DD28 /* DriverInstallTransactionJournalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A416AF322E605254310F9AB0 /* DriverInstallTransactionJournalTests.swift */; };
+		A7555D2ED75739CC0426D165 /* DiagnosticModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5389978740B1FE8E622B1FC2 /* DiagnosticModels.swift */; };
+		A7D29E599DA2316D6ED63236 /* AppResourceLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76FE220B1BBB20953E15B728 /* AppResourceLocator.swift */; };
+		A8974BC894BF11F36FCB5127 /* PrinterConfigurationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2320ABDA191F63EEB393CF /* PrinterConfigurationStore.swift */; };
+		ABA5062336751D4A79A67775 /* DiagnosticModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5389978740B1FE8E622B1FC2 /* DiagnosticModels.swift */; };
+		ABE8F1AA74245D3280E400B7 /* DriverInstallPreflight.swift in Sources */ = {isa = PBXBuildFile; fileRef = B88B8F31F59F70BC999D7F15 /* DriverInstallPreflight.swift */; };
+		B3110A6B06B80D9CF1619C91 /* IPPProtocolCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4734B441C2C01FF5EB4280D6 /* IPPProtocolCodec.swift */; };
+		B40D770A18C4D21FD6DC5FC5 /* CUPSQueueModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CD9FA788CF13CA76EEC589 /* CUPSQueueModels.swift */; };
+		B451BAAE283EA5039B78E11D /* HP102WCTLCLIReadinessManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3098396E74832B385C22B3F /* HP102WCTLCLIReadinessManager.swift */; };
+		B715FE01C10CED6C626B150B /* DriverInstallAtomicRollback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16EE9A7D28543A7749D2078E /* DriverInstallAtomicRollback.swift */; };
+		B80158C661A70CDD51C8CD2B /* IPPProtocolCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4734B441C2C01FF5EB4280D6 /* IPPProtocolCodec.swift */; };
+		B8A2D324265C8653E2FAF7CA /* DetectionSnapshotPresentation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AA1332FA523C68C85D4C06A /* DetectionSnapshotPresentation.swift */; };
+		B9DDF41A1839A3789BAAB238 /* ProductIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CE947C31BCB51BB0C06E7B6 /* ProductIdentity.swift */; };
+		BB45173ECAD2CB196E4B06AC /* DriverInstallAtomicInstaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CF0DD3C4F16EA59ED64A157 /* DriverInstallAtomicInstaller.swift */; };
+		BB8ECBD119828A0354EA40F8 /* DriverManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4477992A7C0E6760AC6B345D /* DriverManagerApp.swift */; };
+		BDD8006D39ECCA7CAD1F1DCD /* HP102WCTLProcessRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B35D343F8EC22DDB09D475F1 /* HP102WCTLProcessRunner.swift */; };
+		BE255899492C95BFBA2DD72B /* HP102WCTLCommandBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADBE9158E08C39FAB37D7B83 /* HP102WCTLCommandBuilder.swift */; };
+		C23D86059DBC4546E20728B8 /* IPPProtocolCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4734B441C2C01FF5EB4280D6 /* IPPProtocolCodec.swift */; };
+		C388FC35A84777D8D06E2921 /* CUPSQueueModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22CD9FA788CF13CA76EEC589 /* CUPSQueueModels.swift */; };
+		C5DCD1A4515624F4FA1DDE62 /* InstallExecutionSnapshotGuard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EE22E14268A3A8CE502E923 /* InstallExecutionSnapshotGuard.swift */; };
+		C60AD06B3651A9F665EA5D86 /* CLIUninstallFinalizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E434E7FDE56E3AAE7BFCEDE /* CLIUninstallFinalizerTests.swift */; };
+		CC8C3DC2935C13DEFF064F4D /* HP102WCTLBinaryContractTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B21DBFD204056B4EE595148D /* HP102WCTLBinaryContractTests.swift */; };
+		CF7AD58FB111E27D56AB5AEB /* PrinterConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35A7C9E1DEB69961283F94E /* PrinterConfiguration.swift */; };
+		D02696E8A2E9CB5F0337DBF2 /* DriverDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40EC2F53D36A5F916EFB7C40 /* DriverDiagnostics.swift */; };
+		D0969D8102E6C5E43BFDAB3F /* HP102WCTLProcessRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B35D343F8EC22DDB09D475F1 /* HP102WCTLProcessRunner.swift */; };
+		D0F979695D6BAE0145FCF18E /* DriverInstallTransactionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70DA52A18E98A4AE49E36FC5 /* DriverInstallTransactionCoordinator.swift */; };
+		D3754861813A6639064B61AF /* ProductIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CE947C31BCB51BB0C06E7B6 /* ProductIdentity.swift */; };
+		D6FB797AE5A0BCBCE8BEFC0E /* DriverManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EA7227C8777DF86CCEAC62E /* DriverManifest.swift */; };
+		D70E45D6EF8CC42DAF142CC2 /* DriverResourceIntegrity.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAC612F9429010B9DCFE48A9 /* DriverResourceIntegrity.swift */; };
+		D7EFE0F34AA668CFE30DB023 /* DriverInstallBackup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C094A06B248E213B4DEC494 /* DriverInstallBackup.swift */; };
+		E25714D71F98918BE872FC4F /* DriverInstallAtomicRollbackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55D74EF1051103DAD68F8114 /* DriverInstallAtomicRollbackTests.swift */; };
+		E28F36170A2382B012DFBBDB /* PrinterDiscoveryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73ACF86EE3DEF24E27E1C236 /* PrinterDiscoveryManager.swift */; };
+		E448A4AC7C623EA71D69384F /* IPPProtocolCodecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DF9D7DD2E21994788BA9094 /* IPPProtocolCodecTests.swift */; };
+		E6F18E094304A4F9122C4532 /* CUPSQueueConfiguratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 909354EF41636A50836DB4FD /* CUPSQueueConfiguratorTests.swift */; };
+		E7868E466B05B8A5AA6E8106 /* DriverResourceIntegrity.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAC612F9429010B9DCFE48A9 /* DriverResourceIntegrity.swift */; };
+		EAFF0E461F3EEAE765B1F2FE /* DriverInstallAtomicInstallerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E367E0092C358C61240113 /* DriverInstallAtomicInstallerTests.swift */; };
+		EB4DD62EAF65834527A468A9 /* PrinterConfigurationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2320ABDA191F63EEB393CF /* PrinterConfigurationStore.swift */; };
+		EDF5571AC5C4497D6C244D93 /* HP102WCTLExecutionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C43A91D9FA028F1AB7F4183 /* HP102WCTLExecutionModels.swift */; };
+		EFFF372092CD14338B0D868B /* HP102WCTLMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD64981D1A62957F7E0582CC /* HP102WCTLMain.swift */; };
+		F24E26E9F7918BC1E9EDB323 /* CUPSQueueConfigurator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3FBEB89A43EFD43E7D83973 /* CUPSQueueConfigurator.swift */; };
+		FA58BC4E58452F9B4B635ECB /* DetectionCommandPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BAB54ABD9C65E2FEE91CC96 /* DetectionCommandPolicy.swift */; };
+		FAEB5D32989FF13A1893ED77 /* DriverResourceIntegrity.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAC612F9429010B9DCFE48A9 /* DriverResourceIntegrity.swift */; };
+		FDD9AEE2C93458B624F26161 /* DriverInstallTransactionJournal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B457C1C818AAC9FAD907486 /* DriverInstallTransactionJournal.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1A0F4B08B9E25D5DB0649A0D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4F27A0F7E93E31167B1663D3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 32243351B963660941F90E80;
+			remoteInfo = hp102wctl;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0D4009346BF0E64B6266F55F /* HP102WCTLLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLLocator.swift; sourceTree = "<group>"; };
+		0FEA6210E14ABE899E66CA49 /* Drivers */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Drivers; sourceTree = SOURCE_ROOT; };
+		11A7C60BDCBD1D10CEC8DE0A /* CUPSQueueDiscoveryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CUPSQueueDiscoveryManager.swift; sourceTree = "<group>"; };
+		16EE9A7D28543A7749D2078E /* DriverInstallAtomicRollback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallAtomicRollback.swift; sourceTree = "<group>"; };
+		1D8F3A5C63D814D67FD2A282 /* InstallExecutionSnapshotGuardTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallExecutionSnapshotGuardTests.swift; sourceTree = "<group>"; };
+		1E434E7FDE56E3AAE7BFCEDE /* CLIUninstallFinalizerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CLIUninstallFinalizerTests.swift; sourceTree = "<group>"; };
+		22CD9FA788CF13CA76EEC589 /* CUPSQueueModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CUPSQueueModels.swift; sourceTree = "<group>"; };
+		2418AD20E566C87E52383395 /* CoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		24F442E4DC484D4A14664CFC /* InstallModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallModels.swift; sourceTree = "<group>"; };
+		276BC5FF36C8EC5C5B5C3C78 /* InstallPlanRegistryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallPlanRegistryTests.swift; sourceTree = "<group>"; };
+		2BAB54ABD9C65E2FEE91CC96 /* DetectionCommandPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionCommandPolicy.swift; sourceTree = "<group>"; };
+		330766E89AE36BD196590976 /* DriverInstallExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallExecutor.swift; sourceTree = "<group>"; };
+		388F01E1930B643DF79F6AD7 /* DriverInstallRecoveryAuditorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallRecoveryAuditorTests.swift; sourceTree = "<group>"; };
+		3CF0DD3C4F16EA59ED64A157 /* DriverInstallAtomicInstaller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallAtomicInstaller.swift; sourceTree = "<group>"; };
+		40EC2F53D36A5F916EFB7C40 /* DriverDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverDiagnostics.swift; sourceTree = "<group>"; };
+		4477992A7C0E6760AC6B345D /* DriverManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverManagerApp.swift; sourceTree = "<group>"; };
+		4734B441C2C01FF5EB4280D6 /* IPPProtocolCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPPProtocolCodec.swift; sourceTree = "<group>"; };
+		4C094A06B248E213B4DEC494 /* DriverInstallBackup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallBackup.swift; sourceTree = "<group>"; };
+		4C2029653A3565340EE6A88A /* DetectionSnapshotService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionSnapshotService.swift; sourceTree = "<group>"; };
+		4DF9D7DD2E21994788BA9094 /* IPPProtocolCodecTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPPProtocolCodecTests.swift; sourceTree = "<group>"; };
+		4EA7227C8777DF86CCEAC62E /* DriverManifest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverManifest.swift; sourceTree = "<group>"; };
+		4EE22E14268A3A8CE502E923 /* InstallExecutionSnapshotGuard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallExecutionSnapshotGuard.swift; sourceTree = "<group>"; };
+		5389978740B1FE8E622B1FC2 /* DiagnosticModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosticModels.swift; sourceTree = "<group>"; };
+		55D74EF1051103DAD68F8114 /* DriverInstallAtomicRollbackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallAtomicRollbackTests.swift; sourceTree = "<group>"; };
+		5C43A91D9FA028F1AB7F4183 /* HP102WCTLExecutionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLExecutionModels.swift; sourceTree = "<group>"; };
+		623C5DA342E70C1844B380A5 /* DriverInstallBackupTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallBackupTests.swift; sourceTree = "<group>"; };
+		6A2FAD73D2F77054BC092FC3 /* HP102WCTLExecutionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLExecutionTests.swift; sourceTree = "<group>"; };
+		6C6199BB8E6BDA7297D8F7A6 /* CLIUninstallFinalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CLIUninstallFinalizer.swift; sourceTree = "<group>"; };
+		6D5E9032F3A2B094FCFE21DC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		70DA52A18E98A4AE49E36FC5 /* DriverInstallTransactionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallTransactionCoordinator.swift; sourceTree = "<group>"; };
+		73ACF86EE3DEF24E27E1C236 /* PrinterDiscoveryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterDiscoveryManager.swift; sourceTree = "<group>"; };
+		76FE220B1BBB20953E15B728 /* AppResourceLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppResourceLocator.swift; sourceTree = "<group>"; };
+		77A08DEEE98C71630A81B83D /* HP102WCTLExecutionPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLExecutionPolicy.swift; sourceTree = "<group>"; };
+		7CE947C31BCB51BB0C06E7B6 /* ProductIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductIdentity.swift; sourceTree = "<group>"; };
+		7F288F84621C6FA23878CD9D /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		8AA1332FA523C68C85D4C06A /* DetectionSnapshotPresentation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionSnapshotPresentation.swift; sourceTree = "<group>"; };
+		8B457C1C818AAC9FAD907486 /* DriverInstallTransactionJournal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallTransactionJournal.swift; sourceTree = "<group>"; };
+		8D210E9E287FDB8FCF2FB291 /* DetectionSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionSnapshot.swift; sourceTree = "<group>"; };
+		909354EF41636A50836DB4FD /* CUPSQueueConfiguratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CUPSQueueConfiguratorTests.swift; sourceTree = "<group>"; };
+		9504C9536CAE81FA004ACDD3 /* App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = App.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		95D363EC2996DA9BF7C7E8B8 /* PrinterConfigurationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterConfigurationTests.swift; sourceTree = "<group>"; };
+		9C180F8AB9DC4C13BA0CFD9B /* InstallExecutionChainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallExecutionChainTests.swift; sourceTree = "<group>"; };
+		9E57E9BE51D4755D6C4F736B /* DriverInstallRecoveryAuditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallRecoveryAuditor.swift; sourceTree = "<group>"; };
+		9F9FCF1FC5C753134F24EDC4 /* PostInstallVerifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostInstallVerifierTests.swift; sourceTree = "<group>"; };
+		A416AF322E605254310F9AB0 /* DriverInstallTransactionJournalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallTransactionJournalTests.swift; sourceTree = "<group>"; };
+		A5C11F28E55D41AFCAFD10EA /* PostInstallVerifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostInstallVerifier.swift; sourceTree = "<group>"; };
+		A7C1007BCB900C4D2663EEBE /* HP102WCTLPrivilegedRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLPrivilegedRunner.swift; sourceTree = "<group>"; };
+		AD2320ABDA191F63EEB393CF /* PrinterConfigurationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterConfigurationStore.swift; sourceTree = "<group>"; };
+		AD64981D1A62957F7E0582CC /* HP102WCTLMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLMain.swift; sourceTree = "<group>"; };
+		ADBE9158E08C39FAB37D7B83 /* HP102WCTLCommandBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLCommandBuilder.swift; sourceTree = "<group>"; };
+		B21DBFD204056B4EE595148D /* HP102WCTLBinaryContractTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLBinaryContractTests.swift; sourceTree = "<group>"; };
+		B35D343F8EC22DDB09D475F1 /* HP102WCTLProcessRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLProcessRunner.swift; sourceTree = "<group>"; };
+		B88B8F31F59F70BC999D7F15 /* DriverInstallPreflight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallPreflight.swift; sourceTree = "<group>"; };
+		C0609C841243CE0FB8121BD7 /* DriverInstallPreflightTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallPreflightTests.swift; sourceTree = "<group>"; };
+		C3FBEB89A43EFD43E7D83973 /* CUPSQueueConfigurator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CUPSQueueConfigurator.swift; sourceTree = "<group>"; };
+		C6D93D95870E18A5825C1B02 /* HP102WCTLClientService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLClientService.swift; sourceTree = "<group>"; };
+		C888A642A4208EE710FE9F5E /* DriverInstallAtomicRestorerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallAtomicRestorerTests.swift; sourceTree = "<group>"; };
+		CAC612F9429010B9DCFE48A9 /* DriverResourceIntegrity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverResourceIntegrity.swift; sourceTree = "<group>"; };
+		CCBE0F7FFF4C8E3BCC93CE99 /* HP102WCTLCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLCommand.swift; sourceTree = "<group>"; };
+		DA3BAFDF6A3B02F22977FFB5 /* hp102wctl */ = {isa = PBXFileReference; includeInIndex = 0; path = hp102wctl; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1E2B1AE6EC1A8006688FD15 /* InstallPlanRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstallPlanRegistry.swift; sourceTree = "<group>"; };
+		E28687F00E212BB75440320C /* DriverInstallTransactionCoordinatorGateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallTransactionCoordinatorGateTests.swift; sourceTree = "<group>"; };
+		E35A7C9E1DEB69961283F94E /* PrinterConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterConfiguration.swift; sourceTree = "<group>"; };
+		E445D2B4E8F1D371FAC8B46A /* AppCLITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AppCLITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2270F60ACB35C34B3414687 /* CUPSQueueDiscoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CUPSQueueDiscoveryTests.swift; sourceTree = "<group>"; };
+		F3098396E74832B385C22B3F /* HP102WCTLCLIReadinessManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HP102WCTLCLIReadinessManager.swift; sourceTree = "<group>"; };
+		F3866D04DC4EE684799A4CED /* DriverInstallFileSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallFileSystem.swift; sourceTree = "<group>"; };
+		F6E367E0092C358C61240113 /* DriverInstallAtomicInstallerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriverInstallAtomicInstallerTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0DD00A443DA55BB91C026D6E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				6D5E9032F3A2B094FCFE21DC /* ContentView.swift */,
+				11A7C60BDCBD1D10CEC8DE0A /* CUPSQueueDiscoveryManager.swift */,
+				4477992A7C0E6760AC6B345D /* DriverManagerApp.swift */,
+				AD2320ABDA191F63EEB393CF /* PrinterConfigurationStore.swift */,
+				73ACF86EE3DEF24E27E1C236 /* PrinterDiscoveryManager.swift */,
+				36780653E2B5733DFA855B6B /* CLIExecution */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		33AFE68D34F79474AB0116A4 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				AD64981D1A62957F7E0582CC /* HP102WCTLMain.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		36780653E2B5733DFA855B6B /* CLIExecution */ = {
+			isa = PBXGroup;
+			children = (
+				C6D93D95870E18A5825C1B02 /* HP102WCTLClientService.swift */,
+				F3098396E74832B385C22B3F /* HP102WCTLCLIReadinessManager.swift */,
+				CCBE0F7FFF4C8E3BCC93CE99 /* HP102WCTLCommand.swift */,
+				ADBE9158E08C39FAB37D7B83 /* HP102WCTLCommandBuilder.swift */,
+				5C43A91D9FA028F1AB7F4183 /* HP102WCTLExecutionModels.swift */,
+				77A08DEEE98C71630A81B83D /* HP102WCTLExecutionPolicy.swift */,
+				0D4009346BF0E64B6266F55F /* HP102WCTLLocator.swift */,
+				A7C1007BCB900C4D2663EEBE /* HP102WCTLPrivilegedRunner.swift */,
+				B35D343F8EC22DDB09D475F1 /* HP102WCTLProcessRunner.swift */,
+				4EE22E14268A3A8CE502E923 /* InstallExecutionSnapshotGuard.swift */,
+			);
+			path = CLIExecution;
+			sourceTree = "<group>";
+		};
+		3CA21C478D9537B7848F33E2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9504C9536CAE81FA004ACDD3 /* App.app */,
+				E445D2B4E8F1D371FAC8B46A /* AppCLITests.xctest */,
+				2418AD20E566C87E52383395 /* CoreTests.xctest */,
+				DA3BAFDF6A3B02F22977FFB5 /* hp102wctl */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3CBD82C671A19CD5A7492C25 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				8D505D6F748794583ADF5EB5 /* Sources */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		55A7193B71BD8C37DEFD7BA6 = {
+			isa = PBXGroup;
+			children = (
+				0FEA6210E14ABE899E66CA49 /* Drivers */,
+				A78E0FA16D98BF4EFF011BC5 /* App */,
+				E4EE6E57AAD5E43D05B8E489 /* CLI */,
+				C501E2AE79FCB9774644D277 /* Config */,
+				8BC5D94842A2A95E468BF907 /* Helper */,
+				3CBD82C671A19CD5A7492C25 /* Shared */,
+				A62BD740441F37B72A7DAE98 /* Tests */,
+				3CA21C478D9537B7848F33E2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8BC5D94842A2A95E468BF907 /* Helper */ = {
+			isa = PBXGroup;
+			children = (
+				9724A2887D0E615BAB189886 /* Sources */,
+			);
+			path = Helper;
+			sourceTree = "<group>";
+		};
+		8D505D6F748794583ADF5EB5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				76FE220B1BBB20953E15B728 /* AppResourceLocator.swift */,
+				22CD9FA788CF13CA76EEC589 /* CUPSQueueModels.swift */,
+				2BAB54ABD9C65E2FEE91CC96 /* DetectionCommandPolicy.swift */,
+				8D210E9E287FDB8FCF2FB291 /* DetectionSnapshot.swift */,
+				8AA1332FA523C68C85D4C06A /* DetectionSnapshotPresentation.swift */,
+				5389978740B1FE8E622B1FC2 /* DiagnosticModels.swift */,
+				4EA7227C8777DF86CCEAC62E /* DriverManifest.swift */,
+				CAC612F9429010B9DCFE48A9 /* DriverResourceIntegrity.swift */,
+				24F442E4DC484D4A14664CFC /* InstallModels.swift */,
+				4734B441C2C01FF5EB4280D6 /* IPPProtocolCodec.swift */,
+				E35A7C9E1DEB69961283F94E /* PrinterConfiguration.swift */,
+				7CE947C31BCB51BB0C06E7B6 /* ProductIdentity.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		900D178C9CB4889EFE1FC0C9 /* AppCLITests */ = {
+			isa = PBXGroup;
+			children = (
+				F2270F60ACB35C34B3414687 /* CUPSQueueDiscoveryTests.swift */,
+				B21DBFD204056B4EE595148D /* HP102WCTLBinaryContractTests.swift */,
+				6A2FAD73D2F77054BC092FC3 /* HP102WCTLExecutionTests.swift */,
+				1D8F3A5C63D814D67FD2A282 /* InstallExecutionSnapshotGuardTests.swift */,
+				95D363EC2996DA9BF7C7E8B8 /* PrinterConfigurationTests.swift */,
+			);
+			path = AppCLITests;
+			sourceTree = "<group>";
+		};
+		9724A2887D0E615BAB189886 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				6C6199BB8E6BDA7297D8F7A6 /* CLIUninstallFinalizer.swift */,
+				C3FBEB89A43EFD43E7D83973 /* CUPSQueueConfigurator.swift */,
+				4C2029653A3565340EE6A88A /* DetectionSnapshotService.swift */,
+				40EC2F53D36A5F916EFB7C40 /* DriverDiagnostics.swift */,
+				3CF0DD3C4F16EA59ED64A157 /* DriverInstallAtomicInstaller.swift */,
+				16EE9A7D28543A7749D2078E /* DriverInstallAtomicRollback.swift */,
+				4C094A06B248E213B4DEC494 /* DriverInstallBackup.swift */,
+				330766E89AE36BD196590976 /* DriverInstallExecutor.swift */,
+				F3866D04DC4EE684799A4CED /* DriverInstallFileSystem.swift */,
+				B88B8F31F59F70BC999D7F15 /* DriverInstallPreflight.swift */,
+				9E57E9BE51D4755D6C4F736B /* DriverInstallRecoveryAuditor.swift */,
+				70DA52A18E98A4AE49E36FC5 /* DriverInstallTransactionCoordinator.swift */,
+				8B457C1C818AAC9FAD907486 /* DriverInstallTransactionJournal.swift */,
+				E1E2B1AE6EC1A8006688FD15 /* InstallPlanRegistry.swift */,
+				A5C11F28E55D41AFCAFD10EA /* PostInstallVerifier.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A44A212426A719DDAEA315F0 /* hp102wctl */ = {
+			isa = PBXGroup;
+			children = (
+				33AFE68D34F79474AB0116A4 /* Sources */,
+			);
+			path = hp102wctl;
+			sourceTree = "<group>";
+		};
+		A62BD740441F37B72A7DAE98 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				900D178C9CB4889EFE1FC0C9 /* AppCLITests */,
+				AF0F873400BF9E6CA1B49C27 /* CoreTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		A78E0FA16D98BF4EFF011BC5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0DD00A443DA55BB91C026D6E /* Sources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AF0F873400BF9E6CA1B49C27 /* CoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				1E434E7FDE56E3AAE7BFCEDE /* CLIUninstallFinalizerTests.swift */,
+				909354EF41636A50836DB4FD /* CUPSQueueConfiguratorTests.swift */,
+				F6E367E0092C358C61240113 /* DriverInstallAtomicInstallerTests.swift */,
+				C888A642A4208EE710FE9F5E /* DriverInstallAtomicRestorerTests.swift */,
+				55D74EF1051103DAD68F8114 /* DriverInstallAtomicRollbackTests.swift */,
+				623C5DA342E70C1844B380A5 /* DriverInstallBackupTests.swift */,
+				C0609C841243CE0FB8121BD7 /* DriverInstallPreflightTests.swift */,
+				388F01E1930B643DF79F6AD7 /* DriverInstallRecoveryAuditorTests.swift */,
+				E28687F00E212BB75440320C /* DriverInstallTransactionCoordinatorGateTests.swift */,
+				A416AF322E605254310F9AB0 /* DriverInstallTransactionJournalTests.swift */,
+				9C180F8AB9DC4C13BA0CFD9B /* InstallExecutionChainTests.swift */,
+				276BC5FF36C8EC5C5B5C3C78 /* InstallPlanRegistryTests.swift */,
+				4DF9D7DD2E21994788BA9094 /* IPPProtocolCodecTests.swift */,
+				9F9FCF1FC5C753134F24EDC4 /* PostInstallVerifierTests.swift */,
+			);
+			path = CoreTests;
+			sourceTree = "<group>";
+		};
+		C501E2AE79FCB9774644D277 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				7F288F84621C6FA23878CD9D /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		E4EE6E57AAD5E43D05B8E489 /* CLI */ = {
+			isa = PBXGroup;
+			children = (
+				A44A212426A719DDAEA315F0 /* hp102wctl */,
+			);
+			path = CLI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		32243351B963660941F90E80 /* hp102wctl */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 34C7D5EE2297B2F5CD13704F /* Build configuration list for PBXNativeTarget "hp102wctl" */;
+			buildPhases = (
+				15CE7BC55B5484B9FF1A3426 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = hp102wctl;
+			packageProductDependencies = (
+			);
+			productName = hp102wctl;
+			productReference = DA3BAFDF6A3B02F22977FFB5 /* hp102wctl */;
+			productType = "com.apple.product-type.tool";
+		};
+		543D1180F00CFDF6791FFAA8 /* App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7883087258EEDA7582BE791D /* Build configuration list for PBXNativeTarget "App" */;
+			buildPhases = (
+				8D1C562C0320C240D20CD96E /* Sources */,
+				6E0E3163D31C498A4F50336A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = App;
+			packageProductDependencies = (
+			);
+			productName = App;
+			productReference = 9504C9536CAE81FA004ACDD3 /* App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		675D49CBF461CEAD83BAFC00 /* CoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8EBC381A61F21E88EB95BAB5 /* Build configuration list for PBXNativeTarget "CoreTests" */;
+			buildPhases = (
+				B49347F95EB8A62AEDF5B83B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CoreTests;
+			packageProductDependencies = (
+			);
+			productName = CoreTests;
+			productReference = 2418AD20E566C87E52383395 /* CoreTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CEC6D92E416E8DEAF29BF9E4 /* AppCLITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94FA063AC3EACB4BD5134A1E /* Build configuration list for PBXNativeTarget "AppCLITests" */;
+			buildPhases = (
+				BF61FA885296738166AAB7EF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9EB9A892B2A0D5E3F425083A /* PBXTargetDependency */,
+			);
+			name = AppCLITests;
+			packageProductDependencies = (
+			);
+			productName = AppCLITests;
+			productReference = E445D2B4E8F1D371FAC8B46A /* AppCLITests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4F27A0F7E93E31167B1663D3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					32243351B963660941F90E80 = {
+						ProvisioningStyle = Automatic;
+					};
+					543D1180F00CFDF6791FFAA8 = {
+						ProvisioningStyle = Automatic;
+					};
+					675D49CBF461CEAD83BAFC00 = {
+						ProvisioningStyle = Automatic;
+					};
+					CEC6D92E416E8DEAF29BF9E4 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C4DD1D3E01B77FC72280170A /* Build configuration list for PBXProject "HPLaser102wDriverManager" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 55A7193B71BD8C37DEFD7BA6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3CA21C478D9537B7848F33E2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				543D1180F00CFDF6791FFAA8 /* App */,
+				32243351B963660941F90E80 /* hp102wctl */,
+				675D49CBF461CEAD83BAFC00 /* CoreTests */,
+				CEC6D92E416E8DEAF29BF9E4 /* AppCLITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6E0E3163D31C498A4F50336A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				298C0FC4F32F58016DABBC95 /* Drivers in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		15CE7BC55B5484B9FF1A3426 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6DEB5D2CB6E9FD113B536515 /* AppResourceLocator.swift in Sources */,
+				8215CAA6DBFD2314F8030DE7 /* CLIUninstallFinalizer.swift in Sources */,
+				F24E26E9F7918BC1E9EDB323 /* CUPSQueueConfigurator.swift in Sources */,
+				B40D770A18C4D21FD6DC5FC5 /* CUPSQueueModels.swift in Sources */,
+				FA58BC4E58452F9B4B635ECB /* DetectionCommandPolicy.swift in Sources */,
+				6F3A4C16573AC587C5763F18 /* DetectionSnapshot.swift in Sources */,
+				B8A2D324265C8653E2FAF7CA /* DetectionSnapshotPresentation.swift in Sources */,
+				773C4D3078A8908769D467A7 /* DetectionSnapshotService.swift in Sources */,
+				A7555D2ED75739CC0426D165 /* DiagnosticModels.swift in Sources */,
+				D02696E8A2E9CB5F0337DBF2 /* DriverDiagnostics.swift in Sources */,
+				BB45173ECAD2CB196E4B06AC /* DriverInstallAtomicInstaller.swift in Sources */,
+				B715FE01C10CED6C626B150B /* DriverInstallAtomicRollback.swift in Sources */,
+				3F64CB1F2350DF597AB4C9E3 /* DriverInstallBackup.swift in Sources */,
+				66D048ABDFF7FE9577793A35 /* DriverInstallExecutor.swift in Sources */,
+				555F62D2CC5E24BB8EA7D8AC /* DriverInstallFileSystem.swift in Sources */,
+				ABE8F1AA74245D3280E400B7 /* DriverInstallPreflight.swift in Sources */,
+				5CD766C5C1C88AC55BAFAE51 /* DriverInstallRecoveryAuditor.swift in Sources */,
+				00D90EB97E7A22A79862BAE0 /* DriverInstallTransactionCoordinator.swift in Sources */,
+				FDD9AEE2C93458B624F26161 /* DriverInstallTransactionJournal.swift in Sources */,
+				D6FB797AE5A0BCBCE8BEFC0E /* DriverManifest.swift in Sources */,
+				2949B78F1399D1182A2070AF /* DriverResourceIntegrity.swift in Sources */,
+				EFFF372092CD14338B0D868B /* HP102WCTLMain.swift in Sources */,
+				B3110A6B06B80D9CF1619C91 /* IPPProtocolCodec.swift in Sources */,
+				7AC7E9CAFA447CA3C2EC0358 /* InstallModels.swift in Sources */,
+				7F0311FD54821AE4DF338EA5 /* InstallPlanRegistry.swift in Sources */,
+				878330CE80851ECD4FFCB9E0 /* PostInstallVerifier.swift in Sources */,
+				4C80D18B60A8F09484502C5E /* PrinterConfiguration.swift in Sources */,
+				A0B34D71CC7E77DB4EBCFCC7 /* ProductIdentity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D1C562C0320C240D20CD96E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C1BA9C0CDFA7D1C3EE8A718 /* AppResourceLocator.swift in Sources */,
+				019858B0FE15BDB82015B47F /* CUPSQueueDiscoveryManager.swift in Sources */,
+				65EC5283989013D226DC2836 /* CUPSQueueModels.swift in Sources */,
+				191F1BC9D71EAA860FF5EEE3 /* ContentView.swift in Sources */,
+				9C2EACD33DDD118EF53B279E /* DetectionCommandPolicy.swift in Sources */,
+				18D780C09E14CE82FB92158E /* DetectionSnapshot.swift in Sources */,
+				27AB834BC0987B075847317A /* DetectionSnapshotPresentation.swift in Sources */,
+				0D3BC1F28ABB8A78786088D5 /* DiagnosticModels.swift in Sources */,
+				BB8ECBD119828A0354EA40F8 /* DriverManagerApp.swift in Sources */,
+				075D0579598214296B6CF7F0 /* DriverManifest.swift in Sources */,
+				FAEB5D32989FF13A1893ED77 /* DriverResourceIntegrity.swift in Sources */,
+				16DC434420DD558539623A78 /* HP102WCTLCLIReadinessManager.swift in Sources */,
+				09C8C236DFAF43D515E853CA /* HP102WCTLClientService.swift in Sources */,
+				68FCDCA8A6EC5C4AD3687622 /* HP102WCTLCommand.swift in Sources */,
+				283B172BE1E81D7F14825E8C /* HP102WCTLCommandBuilder.swift in Sources */,
+				1D7E95F59DFDD36B503B88C8 /* HP102WCTLExecutionModels.swift in Sources */,
+				850C63E7C7DDE9A44B35DA4D /* HP102WCTLExecutionPolicy.swift in Sources */,
+				7EEE963D5F62139434F6821B /* HP102WCTLLocator.swift in Sources */,
+				2AE4E099F224EE35A4ADC9D5 /* HP102WCTLPrivilegedRunner.swift in Sources */,
+				BDD8006D39ECCA7CAD1F1DCD /* HP102WCTLProcessRunner.swift in Sources */,
+				60DF113DC7BBC635CF5FC6FF /* IPPProtocolCodec.swift in Sources */,
+				7E94D829D3948A2694F8384C /* InstallExecutionSnapshotGuard.swift in Sources */,
+				2F4021B6C66F1E53E89B36F4 /* InstallModels.swift in Sources */,
+				3BC5386A50A1D70481CBE691 /* PrinterConfiguration.swift in Sources */,
+				EB4DD62EAF65834527A468A9 /* PrinterConfigurationStore.swift in Sources */,
+				E28F36170A2382B012DFBBDB /* PrinterDiscoveryManager.swift in Sources */,
+				236435528A9748728A306A16 /* ProductIdentity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B49347F95EB8A62AEDF5B83B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7D29E599DA2316D6ED63236 /* AppResourceLocator.swift in Sources */,
+				4949B2E7AEAE0011FD39D9E4 /* CLIUninstallFinalizer.swift in Sources */,
+				C60AD06B3651A9F665EA5D86 /* CLIUninstallFinalizerTests.swift in Sources */,
+				A1BE26331C5660489D9A6C08 /* CUPSQueueConfigurator.swift in Sources */,
+				E6F18E094304A4F9122C4532 /* CUPSQueueConfiguratorTests.swift in Sources */,
+				C388FC35A84777D8D06E2921 /* CUPSQueueModels.swift in Sources */,
+				806EDFF98544B793C4212FC0 /* DetectionCommandPolicy.swift in Sources */,
+				775608405B4B9D092C60522D /* DetectionSnapshot.swift in Sources */,
+				72B8258E4EEBC709763F0188 /* DetectionSnapshotPresentation.swift in Sources */,
+				2AEBBD1E13B0B208712B78A7 /* DetectionSnapshotService.swift in Sources */,
+				3873C853F4ED7EBDEE067E0C /* DiagnosticModels.swift in Sources */,
+				65023255EED66C39E73DAC56 /* DriverDiagnostics.swift in Sources */,
+				899E14AC73C25222755777E6 /* DriverInstallAtomicInstaller.swift in Sources */,
+				EAFF0E461F3EEAE765B1F2FE /* DriverInstallAtomicInstallerTests.swift in Sources */,
+				0B7C8B3FEEBBA683221F6E65 /* DriverInstallAtomicRestorerTests.swift in Sources */,
+				955A9069723C6EAA58B855DC /* DriverInstallAtomicRollback.swift in Sources */,
+				E25714D71F98918BE872FC4F /* DriverInstallAtomicRollbackTests.swift in Sources */,
+				D7EFE0F34AA668CFE30DB023 /* DriverInstallBackup.swift in Sources */,
+				1E46B19E31AF2A7167B9DD89 /* DriverInstallBackupTests.swift in Sources */,
+				91EFBE88E89C190A3F377C4E /* DriverInstallExecutor.swift in Sources */,
+				0E0F160189F55CEF55D05918 /* DriverInstallFileSystem.swift in Sources */,
+				99033F8E91E7AD7967E7D860 /* DriverInstallPreflight.swift in Sources */,
+				6EEC23FB512257B5729BFA34 /* DriverInstallPreflightTests.swift in Sources */,
+				572615E74564175FE7572FFC /* DriverInstallRecoveryAuditor.swift in Sources */,
+				6FBF99F57E2A3BD3302946CE /* DriverInstallRecoveryAuditorTests.swift in Sources */,
+				D0F979695D6BAE0145FCF18E /* DriverInstallTransactionCoordinator.swift in Sources */,
+				2C6A278D2D3CB22FEBF5595D /* DriverInstallTransactionCoordinatorGateTests.swift in Sources */,
+				618125183FAF81A63EA3E0E8 /* DriverInstallTransactionJournal.swift in Sources */,
+				A55D27CD4FFFCCE44942DD28 /* DriverInstallTransactionJournalTests.swift in Sources */,
+				56E13045B79E58DD03E923B3 /* DriverManifest.swift in Sources */,
+				E7868E466B05B8A5AA6E8106 /* DriverResourceIntegrity.swift in Sources */,
+				C23D86059DBC4546E20728B8 /* IPPProtocolCodec.swift in Sources */,
+				E448A4AC7C623EA71D69384F /* IPPProtocolCodecTests.swift in Sources */,
+				652ACCFE7B8B4BAF3B8003E5 /* InstallExecutionChainTests.swift in Sources */,
+				07E14AB60D89548B404D01D4 /* InstallModels.swift in Sources */,
+				250CAFB8D460DBE130B0B69C /* InstallPlanRegistry.swift in Sources */,
+				389F443800928673F3CF35CB /* InstallPlanRegistryTests.swift in Sources */,
+				6568AE48192B2DD892A69D6A /* PostInstallVerifier.swift in Sources */,
+				8A77453AFE435B7D73A28FCE /* PostInstallVerifierTests.swift in Sources */,
+				CF7AD58FB111E27D56AB5AEB /* PrinterConfiguration.swift in Sources */,
+				B9DDF41A1839A3789BAAB238 /* ProductIdentity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BF61FA885296738166AAB7EF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B1D3BB630E7B2106F015449 /* AppResourceLocator.swift in Sources */,
+				5F049FC7FCD01558FC572316 /* CUPSQueueDiscoveryManager.swift in Sources */,
+				2794C6A4062F36F16B7B8828 /* CUPSQueueDiscoveryTests.swift in Sources */,
+				58D452B07003347E56A8ABA8 /* CUPSQueueModels.swift in Sources */,
+				62651163753DD3B37C757591 /* DetectionCommandPolicy.swift in Sources */,
+				622A93F10DF8B502F512F599 /* DetectionSnapshot.swift in Sources */,
+				9A7C8E016D35E342F4391A97 /* DetectionSnapshotPresentation.swift in Sources */,
+				ABA5062336751D4A79A67775 /* DiagnosticModels.swift in Sources */,
+				152D184D71CB2016E5E9C97F /* DriverManifest.swift in Sources */,
+				D70E45D6EF8CC42DAF142CC2 /* DriverResourceIntegrity.swift in Sources */,
+				CC8C3DC2935C13DEFF064F4D /* HP102WCTLBinaryContractTests.swift in Sources */,
+				B451BAAE283EA5039B78E11D /* HP102WCTLCLIReadinessManager.swift in Sources */,
+				0809C160F945F021E348C9C7 /* HP102WCTLClientService.swift in Sources */,
+				8BD90999BD92D5A1B0F8FCE5 /* HP102WCTLCommand.swift in Sources */,
+				BE255899492C95BFBA2DD72B /* HP102WCTLCommandBuilder.swift in Sources */,
+				EDF5571AC5C4497D6C244D93 /* HP102WCTLExecutionModels.swift in Sources */,
+				0D6C5807423F4D1E684194AA /* HP102WCTLExecutionPolicy.swift in Sources */,
+				16CD2463C910083639C5DADC /* HP102WCTLExecutionTests.swift in Sources */,
+				6A63A00C6D4BC145B1DB1BD8 /* HP102WCTLLocator.swift in Sources */,
+				2F0C15C3D6F169CEF917EE02 /* HP102WCTLPrivilegedRunner.swift in Sources */,
+				D0969D8102E6C5E43BFDAB3F /* HP102WCTLProcessRunner.swift in Sources */,
+				B80158C661A70CDD51C8CD2B /* IPPProtocolCodec.swift in Sources */,
+				C5DCD1A4515624F4FA1DDE62 /* InstallExecutionSnapshotGuard.swift in Sources */,
+				962F84DDCEF34D3FA385A325 /* InstallExecutionSnapshotGuardTests.swift in Sources */,
+				198FF693934A5AE84FA8D71C /* InstallModels.swift in Sources */,
+				0BA20DAF1AF1FA7B1409BE94 /* PrinterConfiguration.swift in Sources */,
+				A8974BC894BF11F36FCB5127 /* PrinterConfigurationStore.swift in Sources */,
+				943881F17505C52AF37970BD /* PrinterConfigurationTests.swift in Sources */,
+				D3754861813A6639064B61AF /* ProductIdentity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9EB9A892B2A0D5E3F425083A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 32243351B963660941F90E80 /* hp102wctl */;
+			targetProxy = 1A0F4B08B9E25D5DB0649A0D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0E6384EB7B0CA0720185DF00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F288F84621C6FA23878CD9D /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		3EF98F8D9D6643D070C60432 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "HP Laser 102w Driver Manager";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Manager.HPLaser102wDriver;
+				PRODUCT_NAME = "HP Laser 102w Driver Manager";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		497549720DCAC28B0A28883F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.Manager.HPLaser102wDriver.hp102wctl;
+				PRODUCT_NAME = hp102wctl;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		4CB7D7EC61BC32D4C3A6F1D3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F288F84621C6FA23878CD9D /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		6749540F3C9EE513B330D912 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "HP Laser 102w Driver Manager";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Manager.HPLaser102wDriver;
+				PRODUCT_NAME = "HP Laser 102w Driver Manager";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		90ED593ACB94CC80F223E255 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.Manager.HPLaser102wDriver.CoreTests;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		AC77229502785889BC9DD995 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.Manager.HPLaser102wDriver.hp102wctl;
+				PRODUCT_NAME = hp102wctl;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		AD44D321291D040071473612 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_HP102WCTLExecutablePath = "$(BUILT_PRODUCTS_DIR)/hp102wctl";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.Manager.HPLaser102wDriver.AppCLITests;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		D102CA2073B2C5E096A0E953 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.Manager.HPLaser102wDriver.CoreTests;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		DF9E51447942794A0BE9EF7E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGNING_ALLOWED = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_HP102WCTLExecutablePath = "$(BUILT_PRODUCTS_DIR)/hp102wctl";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.Manager.HPLaser102wDriver.AppCLITests;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		34C7D5EE2297B2F5CD13704F /* Build configuration list for PBXNativeTarget "hp102wctl" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				497549720DCAC28B0A28883F /* Debug */,
+				AC77229502785889BC9DD995 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7883087258EEDA7582BE791D /* Build configuration list for PBXNativeTarget "App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EF98F8D9D6643D070C60432 /* Debug */,
+				6749540F3C9EE513B330D912 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8EBC381A61F21E88EB95BAB5 /* Build configuration list for PBXNativeTarget "CoreTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				90ED593ACB94CC80F223E255 /* Debug */,
+				D102CA2073B2C5E096A0E953 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		94FA063AC3EACB4BD5134A1E /* Build configuration list for PBXNativeTarget "AppCLITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD44D321291D040071473612 /* Debug */,
+				DF9E51447942794A0BE9EF7E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C4DD1D3E01B77FC72280170A /* Build configuration list for PBXProject "HPLaser102wDriverManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CB7D7EC61BC32D4C3A6F1D3 /* Debug */,
+				0E6384EB7B0CA0720185DF00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4F27A0F7E93E31167B1663D3 /* Project object */;
+}

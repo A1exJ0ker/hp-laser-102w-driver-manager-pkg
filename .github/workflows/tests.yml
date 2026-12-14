@@ -1,0 +1,47 @@
+name: Tests
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: macos-26
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Require macOS 26 SDK
+        run: |
+          set -euo pipefail
+          sdk_version="$(xcrun --sdk macosx --show-sdk-version)"
+          echo "macOS SDK version: $sdk_version"
+          if ! printf '%s\n' "$sdk_version" | awk -F. '$1 < 26 { exit 1 }'; then
+            echo "::error::macOS 26 or newer SDK is required to build and test this project."
+            exit 1
+          fi
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate project
+        run: xcodegen generate
+
+      - name: Run tests
+        run: |
+          xcodebuild \
+            -project HPLaser102wDriverManager.xcodeproj \
+            -scheme AllTests \
+            -configuration Debug \
+            -derivedDataPath build/DerivedData \
+            -destination 'platform=macOS,arch=arm64' \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY= \
+            DEVELOPMENT_TEAM= \
+            -skipMacroValidation \
+            test

@@ -1,0 +1,37 @@
+HP Laser 102w Driver Manager
+Copyright (C) 2026 HP Laser 102w Driver Manager contributors
+
+Copyright and license scope
+---------------------------
+The project copyright statement is in COPYRIGHT. Unless a file states
+otherwise, the project's original source code, scripts, documentation, and
+artwork are licensed under the GNU General Public License, version 2 only
+(SPDX-License-Identifier: GPL-2.0-only). The complete, unmodified license text
+is in LICENSE.
+
+Third-party software
+--------------------
+The bundled print filter is based on SpliX 2.0.2:
+
+  Project:     SpliX
+  Upstream:    https://github.com/OpenPrinting/splix
+  Tag:         2.0.2
+  Commit:     9bde257882a1ebcf15a97ff4685d34053383e3f8
+  License:    GNU General Public License v2
+  Copyright:  SpliX contributors, as listed in ThirdParty/SpliX-2.0.2/AUTHORS
+
+The corresponding upstream source tree is in ThirdParty/SpliX-2.0.2/source.
+Its license text is in ThirdParty/SpliX-2.0.2/COPYING, and build notes are in
+ThirdParty/SpliX-2.0.2/BUILD-NOTES.md. Do not remove or alter the upstream
+copyright and license notices.
+
+Trademarks and affiliation
+--------------------------
+HP, Laser 102w, and related names or marks are trademarks of HP Inc. or its
+affiliates. This project is an independent compatibility tool. It is not
+affiliated with, endorsed by, sponsored by, or supported by HP Inc.
+
+References to HP hardware and model names describe compatibility targets only.
+They do not imply that this project is an official HP driver, an HP-supported
+product, or a distribution approved by HP Inc. The project does not include or
+license any HP logo or HP proprietary driver code.
